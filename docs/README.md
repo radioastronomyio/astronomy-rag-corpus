@@ -1,54 +1,23 @@
-<!--
 ---
-title: "Documentation"
-description: "Project documentation, specifications, and standards"
-author: "VintageDon"
-date: "2025-12-29"
-version: "1.0"
-status: "Active"
+title: Project documentation
+date: 2026-11-07
+status: Active
 tags:
-  - type: directory-readme
   - domain: documentation
+  - type: reference
 ---
--->
 
 # Documentation
 
-Project documentation including infrastructure references, specifications, and documentation standards.
+The current work is a small arXiv evidence-finder design using files and DuckDB. Implementation is pending Spec01 review.
 
----
+| Document | Purpose |
+|---|---|
+| [Spec01 draft](spec01-evidence-finder.md) | Five-paper proposal, evidence contract, small build sequence, and acceptance checks |
+| [November reassessment](reassessment-2026-11-07.md) | Repository evidence, selected direction, relevant RAG research, and DuckDB constraints |
+| [Documentation standards](documentation-standards/README.md) | Templates and tagging vocabulary; old phase tags do not define current scope |
+| [Infrastructure reference](data-science-infrastructure.md) | Historical cluster reference; verify against current ML01a guidance before use |
 
-## 1. Contents
+The local `restart-2026-10-04/` folder contains a larger historical research proposal. It may be absent from a clean clone and remains uncommitted pending review. Its sources may be useful, but the current pilot does not inherit its 30-question scope or unvalidated reference answers.
 
-```
-docs/
-├── data-science-infrastructure.md      # Cluster connection details and patterns
-├── documentation-standards/            # Templates and tagging strategy
-│   └── README.md
-└── README.md                           # This file
-```
-
----
-
-## 2. Files
-
-| File | Description |
-|------|-------------|
-| `data-science-infrastructure.md` | VM inventory, database connections, environment variables for the research cluster |
-
----
-
-## 3. Subdirectories
-
-| Directory | Description |
-|-----------|-------------|
-| [documentation-standards/](documentation-standards/README.md) | Templates for READMEs, scripts, and controlled tag vocabulary |
-
----
-
-## 4. Related
-
-| Document | Relationship |
-|----------|--------------|
-| [Repository Root](../README.md) | Parent directory |
-| [Work Logs](../work-logs/README.md) | Development history |
+See the [root README](../README.md) for current status, [AGENTS.md](../AGENTS.md) for agent instructions, and [work logs](../work-logs/README.md) for historical milestones.
