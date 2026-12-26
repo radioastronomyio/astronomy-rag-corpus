@@ -1,0 +1,359 @@
+[
+  {
+    "id": "MR01",
+    "object": "ms-0033",
+    "field": "period",
+    "paper": "P6",
+    "reference": "ref-enoto-2021",
+    "doi": "10.3847/2041-8213/ac2665",
+    "version": "2108.02939v1",
+    "evidence": "f1de59299a0105035a299616673a4315f94758ee7c06d77e049f33b81b2b5983",
+    "pdf": "506a6a60be9404ec280102f088b8c9adcb9a69b9d6c129b47893ab71b4099804",
+    "page": 13,
+    "point": [
+      443,
+      252
+    ],
+    "context": "NICER",
+    "label": "Table 1",
+    "unit_scale": "Table 1 row heading",
+    "errors": "Table 1 note",
+    "status": "proposed"
+  },
+  {
+    "id": "MR02",
+    "object": "ms-0033",
+    "field": "period_derivative",
+    "paper": "P6",
+    "reference": "ref-enoto-2021",
+    "doi": "10.3847/2041-8213/ac2665",
+    "version": "2108.02939v1",
+    "evidence": "f1de59299a0105035a299616673a4315f94758ee7c06d77e049f33b81b2b5983",
+    "pdf": "506a6a60be9404ec280102f088b8c9adcb9a69b9d6c129b47893ab71b4099804",
+    "page": 13,
+    "point": [
+      476,
+      265
+    ],
+    "context": "NICER",
+    "label": "Table 1",
+    "unit_scale": "Table 1 row heading",
+    "errors": "Table 1 note",
+    "status": "proposed"
+  },
+  {
+    "id": "MR03",
+    "object": "ms-0033",
+    "field": "surface_dipole_field",
+    "paper": "P6",
+    "reference": "ref-enoto-2021",
+    "doi": "10.3847/2041-8213/ac2665",
+    "version": "2108.02939v1",
+    "evidence": "f1de59299a0105035a299616673a4315f94758ee7c06d77e049f33b81b2b5983",
+    "pdf": "506a6a60be9404ec280102f088b8c9adcb9a69b9d6c129b47893ab71b4099804",
+    "page": 13,
+    "point": [
+      476,
+      343
+    ],
+    "context": "NICER",
+    "label": "Table 1",
+    "unit_scale": "Table 1 row heading",
+    "errors": "Table 1 note",
+    "status": "proposed"
+  },
+  {
+    "id": "MR04",
+    "object": "ms-0033",
+    "field": "spin_down_luminosity",
+    "paper": "P6",
+    "reference": "ref-enoto-2021",
+    "doi": "10.3847/2041-8213/ac2665",
+    "version": "2108.02939v1",
+    "evidence": "f1de59299a0105035a299616673a4315f94758ee7c06d77e049f33b81b2b5983",
+    "pdf": "506a6a60be9404ec280102f088b8c9adcb9a69b9d6c129b47893ab71b4099804",
+    "page": 13,
+    "point": [
+      476,
+      356
+    ],
+    "context": "NICER",
+    "label": "Table 1",
+    "unit_scale": "Table 1 row heading",
+    "errors": "Table 1 note",
+    "status": "proposed"
+  },
+  {
+    "id": "MR05",
+    "object": "ms-0033",
+    "field": "hydrogen_column_density",
+    "paper": "P6",
+    "reference": "ref-enoto-2021",
+    "doi": "10.3847/2041-8213/ac2665",
+    "version": "2108.02939v1",
+    "evidence": "f1de59299a0105035a299616673a4315f94758ee7c06d77e049f33b81b2b5983",
+    "pdf": "506a6a60be9404ec280102f088b8c9adcb9a69b9d6c129b47893ab71b4099804",
+    "page": 13,
+    "point": [
+      476,
+      410
+    ],
+    "context": "Average",
+    "label": "Table 1",
+    "unit_scale": "Table 1 row heading",
+    "errors": "Table 1 note",
+    "status": "proposed"
+  },
+  {
+    "id": "MR06",
+    "object": "ms-0033",
+    "field": "blackbody_temperature",
+    "paper": "P6",
+    "reference": "ref-enoto-2021",
+    "doi": "10.3847/2041-8213/ac2665",
+    "version": "2108.02939v1",
+    "evidence": "f1de59299a0105035a299616673a4315f94758ee7c06d77e049f33b81b2b5983",
+    "pdf": "506a6a60be9404ec280102f088b8c9adcb9a69b9d6c129b47893ab71b4099804",
+    "page": 13,
+    "point": [
+      471,
+      423
+    ],
+    "context": "Average",
+    "label": "Table 1",
+    "unit_scale": "Table 1 row heading",
+    "errors": "Table 1 note",
+    "status": "proposed"
+  },
+  {
+    "id": "MR07",
+    "object": "ms-0033",
+    "field": "photon_index",
+    "paper": "P6",
+    "reference": "ref-enoto-2021",
+    "doi": "10.3847/2041-8213/ac2665",
+    "version": "2108.02939v1",
+    "evidence": "f1de59299a0105035a299616673a4315f94758ee7c06d77e049f33b81b2b5983",
+    "pdf": "506a6a60be9404ec280102f088b8c9adcb9a69b9d6c129b47893ab71b4099804",
+    "page": 13,
+    "point": [
+      476,
+      449
+    ],
+    "context": "Average",
+    "label": "Table 1",
+    "unit_scale": "Table 1 row heading",
+    "errors": "Table 1 note",
+    "status": "proposed"
+  },
+  {
+    "id": "MR08",
+    "object": "ms-0033",
+    "field": "unabsorbed_flux",
+    "paper": "P6",
+    "reference": "ref-enoto-2021",
+    "doi": "10.3847/2041-8213/ac2665",
+    "version": "2108.02939v1",
+    "evidence": "f1de59299a0105035a299616673a4315f94758ee7c06d77e049f33b81b2b5983",
+    "pdf": "506a6a60be9404ec280102f088b8c9adcb9a69b9d6c129b47893ab71b4099804",
+    "page": 13,
+    "point": [
+      476,
+      475
+    ],
+    "context": "Average-2-10",
+    "label": "Table 1",
+    "unit_scale": "Table 1 row heading",
+    "errors": "Table 1 note",
+    "status": "proposed"
+  },
+  {
+    "id": "MR09",
+    "object": "ms-0036",
+    "field": "period",
+    "paper": "P7",
+    "reference": "ref-rea-2016",
+    "doi": "10.3847/2041-8205/828/1/L13",
+    "version": "1607.04107v2",
+    "evidence": "b67edbe1672e836dfe9731a22fa1d26a1918126ef0bc7b1b75f690f7476caa68",
+    "pdf": "5ee3f12992152c95a8ad9b339d1b67598c03cb9c3ca40c1fb3f629d247604109",
+    "page": 3,
+    "point": [
+      336,
+      492
+    ],
+    "context": "NuSTAR-modulation",
+    "label": "Section 3.2",
+    "unit_scale": "fit passage",
+    "errors": "Section 3.1, page 3",
+    "status": "proposed"
+  },
+  {
+    "id": "MR10",
+    "object": "ms-0036",
+    "field": "hydrogen_column_density",
+    "paper": "P7",
+    "reference": "ref-rea-2016",
+    "doi": "10.3847/2041-8205/828/1/L13",
+    "version": "1607.04107v2",
+    "evidence": "aa9fa95fa143eb6130f3261141f9919bc4943b8dfed79041986de93cd4619aeb",
+    "pdf": "5ee3f12992152c95a8ad9b339d1b67598c03cb9c3ca40c1fb3f629d247604109",
+    "page": 4,
+    "point": [
+      172,
+      358
+    ],
+    "context": "joint",
+    "label": "Section 3.3",
+    "unit_scale": "fit passage",
+    "errors": "Section 3.1, page 3",
+    "status": "proposed"
+  },
+  {
+    "id": "MR11",
+    "object": "ms-0036",
+    "field": "blackbody_temperature",
+    "paper": "P7",
+    "reference": "ref-rea-2016",
+    "doi": "10.3847/2041-8205/828/1/L13",
+    "version": "1607.04107v2",
+    "evidence": "aa9fa95fa143eb6130f3261141f9919bc4943b8dfed79041986de93cd4619aeb",
+    "pdf": "5ee3f12992152c95a8ad9b339d1b67598c03cb9c3ca40c1fb3f629d247604109",
+    "page": 4,
+    "point": [
+      209,
+      369
+    ],
+    "context": "kT1",
+    "label": "Section 3.3",
+    "unit_scale": "fit passage",
+    "errors": "Section 3.1, page 3",
+    "status": "proposed"
+  },
+  {
+    "id": "MR12",
+    "object": "ms-0036",
+    "field": "second_blackbody_temperature",
+    "paper": "P7",
+    "reference": "ref-rea-2016",
+    "doi": "10.3847/2041-8205/828/1/L13",
+    "version": "1607.04107v2",
+    "evidence": "aa9fa95fa143eb6130f3261141f9919bc4943b8dfed79041986de93cd4619aeb",
+    "pdf": "5ee3f12992152c95a8ad9b339d1b67598c03cb9c3ca40c1fb3f629d247604109",
+    "page": 4,
+    "point": [
+      83,
+      379
+    ],
+    "context": "kT2",
+    "label": "Section 3.3",
+    "unit_scale": "fit passage",
+    "errors": "Section 3.1, page 3",
+    "status": "proposed"
+  },
+  {
+    "id": "MR13",
+    "object": "ms-0036",
+    "field": "photon_index",
+    "paper": "P7",
+    "reference": "ref-rea-2016",
+    "doi": "10.3847/2041-8205/828/1/L13",
+    "version": "1607.04107v2",
+    "evidence": "aa9fa95fa143eb6130f3261141f9919bc4943b8dfed79041986de93cd4619aeb",
+    "pdf": "5ee3f12992152c95a8ad9b339d1b67598c03cb9c3ca40c1fb3f629d247604109",
+    "page": 4,
+    "point": [
+      209,
+      401
+    ],
+    "context": "joint",
+    "label": "Section 3.3",
+    "unit_scale": "fit passage",
+    "errors": "Section 3.1, page 3",
+    "status": "proposed"
+  },
+  {
+    "id": "MR14",
+    "object": "ms-0040",
+    "field": "period",
+    "paper": "P8",
+    "reference": "ref-bezuidenhout-2025",
+    "doi": "10.1093/mnras/staf773",
+    "version": "2505.04430v1",
+    "evidence": "369c531128eb3725cdd53bfac23e165a2222c487c7d2b9dd562b3ca3b35c1f5b",
+    "pdf": "7849fdfc04157edfbc33a96f121f2f83679c1ab982499f23c302d2916f81ee8d",
+    "page": 4,
+    "point": [
+      467,
+      224
+    ],
+    "context": "current-measured",
+    "label": "Table 2",
+    "unit_scale": "Table 2 row and cell",
+    "errors": "Table 2 caption and Section 3.1",
+    "status": "proposed"
+  },
+  {
+    "id": "MR15",
+    "object": "ms-0040",
+    "field": "period_derivative",
+    "paper": "P8",
+    "reference": "ref-bezuidenhout-2025",
+    "doi": "10.1093/mnras/staf773",
+    "version": "2505.04430v1",
+    "evidence": "369c531128eb3725cdd53bfac23e165a2222c487c7d2b9dd562b3ca3b35c1f5b",
+    "pdf": "7849fdfc04157edfbc33a96f121f2f83679c1ab982499f23c302d2916f81ee8d",
+    "page": 4,
+    "point": [
+      468,
+      231
+    ],
+    "context": "current-measured",
+    "label": "Table 2",
+    "unit_scale": "Table 2 row and cell",
+    "errors": "Table 2 caption and Section 3.1",
+    "status": "proposed"
+  },
+  {
+    "id": "MR16",
+    "object": "ms-0040",
+    "field": "surface_dipole_field",
+    "paper": "P8",
+    "reference": "ref-bezuidenhout-2025",
+    "doi": "10.1093/mnras/staf773",
+    "version": "2505.04430v1",
+    "evidence": "369c531128eb3725cdd53bfac23e165a2222c487c7d2b9dd562b3ca3b35c1f5b",
+    "pdf": "7849fdfc04157edfbc33a96f121f2f83679c1ab982499f23c302d2916f81ee8d",
+    "page": 4,
+    "point": [
+      467,
+      303
+    ],
+    "context": "inferred",
+    "label": "Table 2",
+    "unit_scale": "Table 2 row and cell",
+    "errors": "Table 2 inferred rows, no errors",
+    "status": "proposed"
+  },
+  {
+    "id": "MR17",
+    "object": "ms-0040",
+    "field": "spin_down_luminosity",
+    "paper": "P8",
+    "reference": "ref-bezuidenhout-2025",
+    "doi": "10.1093/mnras/staf773",
+    "version": "2505.04430v1",
+    "evidence": "369c531128eb3725cdd53bfac23e165a2222c487c7d2b9dd562b3ca3b35c1f5b",
+    "pdf": "7849fdfc04157edfbc33a96f121f2f83679c1ab982499f23c302d2916f81ee8d",
+    "page": 4,
+    "point": [
+      467,
+      313
+    ],
+    "context": "inferred",
+    "label": "Table 2",
+    "unit_scale": "Table 2 row and cell",
+    "errors": "Table 2 inferred rows, no errors",
+    "status": "proposed"
+  }
+]

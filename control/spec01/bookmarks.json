@@ -1,0 +1,253 @@
+[
+  {
+    "id": "C01",
+    "paper": "P3",
+    "version": "1201.4684v2",
+    "evidence": "a6c0aa47ceacdf3556ba0b7e84c77b106f4b03bd67fdf702cda457e892107417",
+    "anchor": [
+      1
+    ],
+    "sha256": "c5e9a25f28b0f31314fa8e337b5eccc83affd2669a1d20d2c73408f5af021db3",
+    "pdf": "c5e9a25f28b0f31314fa8e337b5eccc83affd2669a1d20d2c73408f5af021db3",
+    "page": 1,
+    "label": "Abstract",
+    "box": [
+      98,
+      190,
+      515,
+      388
+    ],
+    "span": null,
+    "status": "proposed"
+  },
+  {
+    "id": "C02",
+    "paper": "P4",
+    "version": "1305.3036v2",
+    "evidence": "d6308f6e590c17ab2cb252de16a0bf4cab747165b34fb33cc480bcc4e0d0f068",
+    "anchor": [
+      1
+    ],
+    "sha256": "c3cb55e2968a309c0392c2e34d302a6606ac1ca7d773ed5ca06a95ecdc9869a9",
+    "pdf": "c3cb55e2968a309c0392c2e34d302a6606ac1ca7d773ed5ca06a95ecdc9869a9",
+    "page": 1,
+    "label": "Abstract",
+    "box": [
+      168,
+      245,
+      554,
+      411
+    ],
+    "span": null,
+    "status": "proposed"
+  },
+  {
+    "id": "C03",
+    "paper": "P5",
+    "version": "2011.08653v2",
+    "evidence": "8b36aac1ca31f58ab47f70d9e859a59de1dae3bc41b85859171785be7165db3e",
+    "anchor": [
+      1
+    ],
+    "sha256": "8ade9bd6bc6d46347f1839e473c917f7c3d6b46dc8657b61aa122d98db973d1b",
+    "pdf": "8ade9bd6bc6d46347f1839e473c917f7c3d6b46dc8657b61aa122d98db973d1b",
+    "page": 1,
+    "label": "Abstract",
+    "box": [
+      77,
+      344,
+      534,
+      532
+    ],
+    "span": null,
+    "status": "proposed"
+  },
+  {
+    "id": "C04",
+    "paper": "P4",
+    "version": "1305.3036v2",
+    "evidence": "eb538afd095acb90b85cc4147faa7dcc1b0c5e83dc6910629176628dd86cc837",
+    "anchor": [
+      2
+    ],
+    "sha256": "c3cb55e2968a309c0392c2e34d302a6606ac1ca7d773ed5ca06a95ecdc9869a9",
+    "pdf": "c3cb55e2968a309c0392c2e34d302a6606ac1ca7d773ed5ca06a95ecdc9869a9",
+    "page": 2,
+    "label": "Section 3.3",
+    "box": [
+      300,
+      636,
+      552,
+      774
+    ],
+    "span": null,
+    "status": "proposed"
+  },
+  {
+    "id": "C05",
+    "paper": "P1",
+    "version": "1309.4167v3",
+    "evidence": "6d57f9e78ace7033cb4c8a5412906d44a5777816634a95ae729b94659371587a",
+    "anchor": [
+      "ms.tex",
+      71166,
+      76323
+    ],
+    "sha256": "5212a68c0cf8d25f1ad73cc451df90da387c85706edf0c2fe2701fddd751ebbf",
+    "pdf": "f4c2a5f58ab465103546b27bf8bd00ffae1c9710089f2e8d4070b5fba72ff5ab",
+    "page": 18,
+    "label": "Table 2",
+    "box": [
+      103,
+      54,
+      687,
+      410
+    ],
+    "span": null,
+    "status": "proposed"
+  },
+  {
+    "id": "C06a",
+    "paper": "P2",
+    "version": "1401.6965v1",
+    "evidence": "9303eb7acd0d7a767834daa7ff62393d32fcb3475413c94965c4c60870feeab8",
+    "anchor": [
+      "1822_timing.tex",
+      1153,
+      2182
+    ],
+    "sha256": "15f55fd5876e6c419b1cd1d034f96a08b2b2a42bd0c9958db4ecc9ab4eea19b6",
+    "pdf": "217ca3e5a2c65080594f24fae18d683a75f380698803011bf85604c5c59952b8",
+    "page": 1,
+    "label": "Abstract",
+    "box": [
+      84,
+      224,
+      530,
+      248
+    ],
+    "span": [
+      1718,
+      1839
+    ],
+    "status": "proposed"
+  },
+  {
+    "id": "C06b",
+    "paper": "P2",
+    "version": "1401.6965v1",
+    "evidence": "7c9ae38a48e7c858703d99e4c12d73b7df6d6c434cecef54b6de0bc3a292d42c",
+    "anchor": [
+      "1822_timing.tex",
+      43216,
+      44172
+    ],
+    "sha256": "15f55fd5876e6c419b1cd1d034f96a08b2b2a42bd0c9958db4ecc9ab4eea19b6",
+    "pdf": "217ca3e5a2c65080594f24fae18d683a75f380698803011bf85604c5c59952b8",
+    "page": 7,
+    "label": "Table 1",
+    "box": [
+      49,
+      159,
+      540,
+      169
+    ],
+    "span": [
+      43566,
+      43622
+    ],
+    "status": "proposed"
+  },
+  {
+    "id": "C07",
+    "paper": "P3",
+    "version": "1201.4684v2",
+    "evidence": "71912e4e40508a683fa318ce2686bbd5b65b783374eb2ca25ed750a3cb6a78b9",
+    "anchor": [
+      "manuscript.tex",
+      13343,
+      14415
+    ],
+    "sha256": "f3fa723997e72cef52723cdb6cc3601fd7c0eb18635163586c2fd88a9dac8876",
+    "pdf": "c5e9a25f28b0f31314fa8e337b5eccc83affd2669a1d20d2c73408f5af021db3",
+    "page": 5,
+    "label": "Table 2",
+    "box": [
+      174,
+      560,
+      442,
+      705
+    ],
+    "span": null,
+    "status": "proposed"
+  },
+  {
+    "id": "C08",
+    "paper": "P1",
+    "version": "1309.4167v3",
+    "evidence": "cd57ebf209cd938515d7cb2ffb998031d187a71246e432b52f41984752889848",
+    "anchor": [
+      "ms.tex",
+      34713,
+      34877
+    ],
+    "sha256": "5212a68c0cf8d25f1ad73cc451df90da387c85706edf0c2fe2701fddd751ebbf",
+    "pdf": "f4c2a5f58ab465103546b27bf8bd00ffae1c9710089f2e8d4070b5fba72ff5ab",
+    "page": 7,
+    "label": null,
+    "box": [
+      45,
+      362,
+      298,
+      402
+    ],
+    "span": null,
+    "status": "proposed"
+  },
+  {
+    "id": "C09",
+    "paper": "P4",
+    "version": "1305.3036v2",
+    "evidence": "19ba192d629267de9ce9ccbb028ea17d507e6a74fefda8be5bb98cccdf28b716",
+    "anchor": [
+      "gc_mag_rev5.tex",
+      10841,
+      10915
+    ],
+    "sha256": "185caa3a414231b15657c3614a5662ec12e5afad74c0001b678d658983c5d433",
+    "pdf": "c3cb55e2968a309c0392c2e34d302a6606ac1ca7d773ed5ca06a95ecdc9869a9",
+    "page": 3,
+    "label": "Equation 1",
+    "box": [
+      109,
+      591,
+      288,
+      615
+    ],
+    "span": null,
+    "status": "proposed"
+  },
+  {
+    "id": "C10",
+    "paper": "P1",
+    "version": "1309.4167v3",
+    "evidence": "c9b5995b413650325be8287e1d908688509aef393e670eac5ec7ed8b690fde93",
+    "anchor": [
+      "ms.tex",
+      10772,
+      10823
+    ],
+    "sha256": "5212a68c0cf8d25f1ad73cc451df90da387c85706edf0c2fe2701fddd751ebbf",
+    "pdf": "f4c2a5f58ab465103546b27bf8bd00ffae1c9710089f2e8d4070b5fba72ff5ab",
+    "page": 2,
+    "label": null,
+    "box": [
+      311,
+      452,
+      568,
+      485
+    ],
+    "span": null,
+    "status": "proposed"
+  }
+]

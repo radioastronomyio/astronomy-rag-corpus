@@ -1,107 +1,62 @@
-# AGENTS.md
+---
+title: Astronomy RAG agent guidance
+date: 2026-12-26
+status: Spec 01 pilot awaiting review
+tags:
+  - domain: documentation
+  - type: guide
+---
 
-Entry point for AI coding agents working on this repository.
+# Astronomy RAG Corpus
 
-## Project Identity
+Read the ignored local session pointer if present, then the [README](README.md),
+[design](docs/design.md), [decision packet](docs/spec01-pilot-review.md)
+and [commands](src/spec01/README.md). Update only the local session pointer
+for the active checkout. Preserve the October research notes, other attempts,
+stashes and unrelated work. Follow the host and workspace authoring guidance.
 
-**Domain:** Scientific RAG / Knowledge Engineering
-**Repository:** https://github.com/radioastronomyio/astronomy-rag-corpus
-**Purpose:** A Federated Knowledge Core for astronomical research literature, supporting Retrieval-Augmented Generation for the DESI research portfolio. The system decouples semantic content (PostgreSQL + pgvector), topological relationships (Neo4j), and physical artifacts (SMB storage), unified by NASA ADS Bibcode as the universal identifier.
+## Pilot workflow
 
-**Primary consumers:**
+Use Python 3.14.4, the project environment from the README and Poppler
+26.01.0. Check the [input requirements](docs/spec01-pilot-review.md#reproduction)
+first. Run from the root.
 
-| Project | Repository | Corpus Role |
-|---------|-----------|-------------|
-| DESI Cosmic Void Galaxies | [desi-cosmic-void-galaxies](https://github.com/radioastronomyio/desi-cosmic-void-galaxies) | Void science literature |
-| DESI QSO Anomaly Detection | [desi-qso-anomaly-detection](https://github.com/radioastronomyio/desi-qso-anomaly-detection) | QSO/AGN methodology papers |
-| DESI Quasar Outflows | [desi-quasar-outflows](https://github.com/radioastronomyio/desi-quasar-outflows) | Outflow physics literature |
-
-## Current State
-
-**Phase:** Phase 04 (Extraction) next. Phases 01-03 complete (ideation, frameout, arXiv acquisition client).
-**Date:** March 2026
-
-See `spec/current-state.md` for detailed status.
-
-## Spec Directory
-
-Detailed project context lives in `spec/`. Load only what you need for the task at hand.
-
-| File | Contents | Read when... |
-|------|----------|--------------|
-| [current-state.md](spec/current-state.md) | Where we are, recent work, next steps, blockers | Starting any session, always read this first |
-| [architecture.md](spec/architecture.md) | System design, layer responsibilities, design decisions, data flow | Designing components, making structural decisions |
-| [phases.md](spec/phases.md) | Milestone plan, task statuses, pending decisions | Planning work, picking up tasks |
-| [tech-stack.md](spec/tech-stack.md) | Dependencies, connection patterns, env setup, external service constraints | Writing code, debugging connectivity |
-| [landscape.md](spec/landscape.md) | RAG/GraphRAG evolution, techniques to consider, prior art | Making design decisions about chunking, retrieval, embedding |
-
-## Session Pattern
-
-1. Read `spec/current-state.md` to orient
-2. Load additional spec files relevant to the task
-3. Do work
-4. Update `spec/current-state.md` before session ends
-5. Update other spec files if relevant changes occurred
-
-## Execution Environment
-
-**Primary execution:** ML01 (`/opt/repos/astronomy-rag-corpus/`)
-**Agent runtime:** OpenCode (global config at `~/.config/opencode/opencode.json`)
-**Session management:** aoe (Agent of Empires)
-**Strategic work:** Claude.ai Projects
-**Agentic coding:** Claude Code, OpenCode
-
-## Infrastructure
-
-| Component | Resource | Purpose |
-|-----------|----------|---------|
-| PostgreSQL + pgvector | radio-pgsql01 (10.25.20.8) | Semantic layer, embeddings, vector search |
-| Neo4j | radio-neo4j01 (10.25.20.21) | Topological layer, citation graphs |
-| SMB Storage | radio-fs02 (10.25.20.15) | Physical layer, PDF/LaTeX artifacts |
-| GPU Compute | ML01 (A4000, 16GB) | Embedding generation |
-| Database | `astronomy_rag_corpus` | Dedicated corpus database |
-
-Connection patterns follow `/opt/global-env/research.env`. Never hardcode credentials.
-
-## Repository Structure
-
-```
-astronomy-rag-corpus/
-├── assets/                       # Figures, diagrams, banners
-├── docs/
-│   ├── documentation-standards/  # Templates, tagging strategy
-│   └── data-science-infrastructure.md
-├── internal-files/               # GDR documents, working papers
-├── shared/                       # Shared resources
-├── spec/                         # Project specifications (gitignored)
-├── src/                          # Source code
-│   ├── acquisition/              # arXiv/ADS paper retrieval
-│   ├── extraction/               # LaTeX/PDF text extraction
-│   └── storage/                  # Database, embeddings, retrieval
-├── staging/                      # Staged work (gitignored)
-├── tests/                        # Test suite
-├── work-logs/                    # Milestone-based development history
-├── AGENTS.md                     # This file
-├── CLAUDE.md                     # Pointer to AGENTS.md
-├── conftest.py                   # Pytest configuration
-├── requirements.txt              # Python dependencies
-├── LICENSE                       # MIT
-└── LICENSE-DATA                  # Dataset-specific terms
+```bash
+.venv/bin/python -m unittest discover -s tests/spec01 -v
+.venv/bin/python -m src.spec01 acquire
+.venv/bin/python -m src.spec01 rebuild
+.venv/bin/python -m src.spec01 search J1550-5418 --paper P3
+.venv/bin/python -m src.spec01 trace ms-0036 period
+.venv/bin/python -m src.spec01 evaluate --out outputs/spec01/review
 ```
 
-## Conventions
+Choose a new report directory for each evaluation. Preserve the first run.
+Keep one local writer, close before opening read-only readers, and explicitly
+load FTS. No live network database, GPU, embeddings or service is required.
+Do not install legacy requirements into the shared environment. Keep the
+old prototype separate. The [November reassessment](docs/reassessment-2026-11-07.md)
+records failed collection and unreliable skips in legacy tests.
 
-- **Commits:** Conventional commits (`feat:`, `fix:`, `docs:`, `chore:`)
-- **Branches:** Feature branches off main, PR for merge
-- **Code style:** Type hints on all signatures, NumPy-style docstrings, error handling for network/database failures
-- **Frontmatter:** YAML frontmatter with tags from `docs/documentation-standards/tagging-strategy.md`
-- **Interior READMEs:** Every directory has one
+## Evidence and publication
 
-## Related Repositories
-
-| Repository | Relationship |
-|-----------|-------------|
-| `desi-cosmic-void-galaxies` | Primary consumer, void science literature |
-| `desi-qso-anomaly-detection` | Consumer, QSO/AGN methodology papers |
-| `desi-quasar-outflows` | Consumer, outflow physics literature |
-| `analysis-ready-dataset` | ARD methodology, shared infrastructure patterns |
+- Keep versioned originals and inspection material in ignored
+  `data/raw/spec01/`, derived evidence and DuckDB in `data/processed/spec01/`,
+  local reports in `outputs/spec01/`. Never execute paper TeX or send paper
+  files to another service.
+- Keep [controls](control/spec01/README.md) in Git. Recheck edition identity,
+  hashes, offsets, rendered pages, schema closure and independent proposal
+  evidence before any reviewed change. Retain conflicting support and missing
+  uncertainties. Never infer an alias, silently replace an edition or tune
+  retrieval to the measured set.
+- Discovery fell below target. All 17 contexts remain proposed. Only human
+  review can accept a reading. Report missed, failed, skipped and untested
+  checks separately.
+- Before publication inspect the entire diff for paper material, copied
+  equations, transcriptions, raw values, credentials, local settings, caches
+  and generated artifacts. Exclude all of them.
+- Use feature branches from main, the codex/ prefix for Codex, conventional
+  commits and PRs. Keep the pilot in draft until Don reviews it. Preserve
+  existing permissions and history.
+- Type Python signatures, document interfaces in NumPy style and handle I/O
+  failures explicitly. Use YAML frontmatter, interior READMEs and the
+  [tagging strategy](docs/documentation-standards/tagging-strategy.md).

@@ -1,0 +1,1073 @@
+[
+  {
+    "version": "1309.4167v3",
+    "title": "The McGill Magnetar Catalog",
+    "authors": [
+      "Olausen, S. A.",
+      "Kaspi, V. M."
+    ],
+    "doi": "10.1088/0067-0049/212/1/6",
+    "doi_listed": true,
+    "latest": 3,
+    "key": "P1",
+    "pages": 24,
+    "artifacts": {
+      "html": {
+        "url": "https://arxiv.org/abs/1309.4167v3",
+        "path": "data/raw/spec01/1309.4167v3.html",
+        "role": "html",
+        "bytes": 44217,
+        "sha256": "3d3a14f0d53799dec594a4b3791d008dac0bde21fdf655bb7e0f436069fd0d2e",
+        "retrieved": "2026-12-26T17:11:54+00:00",
+        "method": "download",
+        "verified": "2026-12-26T17:11:54+00:00"
+      },
+      "pdf": {
+        "url": "https://arxiv.org/pdf/1309.4167v3",
+        "path": "data/raw/spec01/1309.4167v3.pdf",
+        "role": "pdf",
+        "bytes": 968937,
+        "sha256": "f4c2a5f58ab465103546b27bf8bd00ffae1c9710089f2e8d4070b5fba72ff5ab",
+        "retrieved": "2026-11-28T22:26:47Z",
+        "method": "reuse",
+        "verified": "2026-12-26T17:15:12+00:00"
+      },
+      "eprint": {
+        "url": "https://arxiv.org/src/1309.4167v3",
+        "path": "data/raw/spec01/1309.4167v3.eprint",
+        "role": "eprint",
+        "bytes": 674964,
+        "sha256": "5212a68c0cf8d25f1ad73cc451df90da387c85706edf0c2fe2701fddd751ebbf",
+        "retrieved": "2026-11-28T22:26:51Z",
+        "method": "reuse",
+        "verified": "2026-12-26T17:15:12+00:00"
+      }
+    },
+    "structure": "tex",
+    "inventory": {
+      "main": "ms.tex",
+      "files": [
+        "emulateapj.cls",
+        "f1.eps",
+        "f10.eps",
+        "f11.eps",
+        "f12.eps",
+        "f13.eps",
+        "f14.eps",
+        "f15.eps",
+        "f16.eps",
+        "f2.eps",
+        "f3.eps",
+        "f4.eps",
+        "f5.eps",
+        "f6.eps",
+        "f7.eps",
+        "f8.eps",
+        "f9.eps",
+        "ms.bbl",
+        "ms.tex"
+      ],
+      "closure": [
+        {
+          "member": "ms.tex",
+          "inputs": [],
+          "labels": [
+            "sec:Data",
+            "sec:Discussion",
+            "fig:MagDisc",
+            "fig:MagGalPos",
+            "fig:HistoLong",
+            "fig:HistoLat",
+            "sec:ScaleHeight",
+            "fig:GalZ",
+            "sec:Timing",
+            "fig:HistoP",
+            "fig:HistoB",
+            "fig:HistoEdot",
+            "fig:HistoAge",
+            "fig:PPdot",
+            "sec:DiscXray",
+            "fig:GamkTvsB",
+            "fig:LxvsGamkT",
+            "fig:LxvsTiming",
+            "fig:kTvsAge",
+            "fig:MultiPPdot",
+            "fig:MultiFlux",
+            "tab:Pos",
+            "tab:Time",
+            "tab:Xray",
+            "tab:OIR",
+            "tab:RadIR",
+            "tab:HX",
+            "tab:Dist",
+            "tab:Name"
+          ],
+          "environments": {
+            "deluxetable*": 7,
+            "deluxetable": 1
+          },
+          "sections": 5,
+          "brackets": 1,
+          "dollar_pairs": 12
+        }
+      ],
+      "duplicates": [],
+      "tables": 8,
+      "sections": 5,
+      "pdf_table_candidates": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pdf_section_candidates": [
+        1,
+        2
+      ],
+      "outline": "uncertain: layout, case and columns affect heading detection"
+    },
+    "reason": null
+  },
+  {
+    "version": "1401.6965v1",
+    "title": "The long-term post-outburst spin down and flux relaxation of magnetar Swift J1822.3-1606",
+    "authors": [
+      "Scholz, P.",
+      "Kaspi, V. M.",
+      "Cumming, A."
+    ],
+    "doi": "10.1088/0004-637X/786/1/62",
+    "doi_listed": true,
+    "latest": 1,
+    "key": "P2",
+    "pages": 9,
+    "artifacts": {
+      "html": {
+        "url": "https://arxiv.org/abs/1401.6965v1",
+        "path": "data/raw/spec01/1401.6965v1.html",
+        "role": "html",
+        "bytes": 42405,
+        "sha256": "c05e28afd547ff49504345803535878252c9c4845e468e99697b428ccc4ef5eb",
+        "retrieved": "2026-12-26T17:11:57+00:00",
+        "method": "download",
+        "verified": "2026-12-26T17:11:57+00:00"
+      },
+      "pdf": {
+        "url": "https://arxiv.org/pdf/1401.6965v1",
+        "path": "data/raw/spec01/1401.6965v1.pdf",
+        "role": "pdf",
+        "bytes": 295642,
+        "sha256": "217ca3e5a2c65080594f24fae18d683a75f380698803011bf85604c5c59952b8",
+        "retrieved": "2026-11-28T22:26:57Z",
+        "method": "reuse",
+        "verified": "2026-12-26T17:15:12+00:00"
+      },
+      "eprint": {
+        "url": "https://arxiv.org/src/1401.6965v1",
+        "path": "data/raw/spec01/1401.6965v1.eprint",
+        "role": "eprint",
+        "bytes": 79320,
+        "sha256": "15f55fd5876e6c419b1cd1d034f96a08b2b2a42bd0c9958db4ecc9ab4eea19b6",
+        "retrieved": "2026-11-28T22:27:01Z",
+        "method": "reuse",
+        "verified": "2026-12-26T17:15:12+00:00"
+      }
+    },
+    "structure": "tex",
+    "inventory": {
+      "main": "1822_timing.tex",
+      "files": [
+        "1822_timing.bbl",
+        "1822_timing.tex",
+        "BBarea.eps",
+        "resids.eps",
+        "spectral.eps"
+      ],
+      "closure": [
+        {
+          "member": "1822_timing.tex",
+          "inputs": [],
+          "labels": [
+            "sec:rxteobs",
+            "sec:flux_analysis",
+            "sec:timing_disc",
+            "ta:timing",
+            "fig:resids",
+            "fig:spec",
+            "fig:bbarea"
+          ],
+          "environments": {
+            "deluxetable": 1
+          },
+          "sections": 5,
+          "brackets": 0,
+          "dollar_pairs": 0
+        }
+      ],
+      "duplicates": [],
+      "tables": 1,
+      "sections": 5,
+      "pdf_table_candidates": [
+        1
+      ],
+      "pdf_section_candidates": [
+        1,
+        2,
+        5
+      ],
+      "outline": "uncertain: layout, case and columns affect heading detection"
+    },
+    "reason": null
+  },
+  {
+    "version": "1201.4684v2",
+    "title": "The proper motion of PSR J1550-5418 measured with VLBI: a second magnetar velocity measurement",
+    "authors": [
+      "Deller, A. T.",
+      "Camilo, F.",
+      "Reynolds, J. E.",
+      "Halpern, J. P."
+    ],
+    "doi": "10.1088/2041-8205/748/1/L1",
+    "doi_listed": true,
+    "latest": 2,
+    "key": "P3",
+    "pages": 10,
+    "artifacts": {
+      "html": {
+        "url": "https://arxiv.org/abs/1201.4684v2",
+        "path": "data/raw/spec01/1201.4684v2.html",
+        "role": "html",
+        "bytes": 42083,
+        "sha256": "769fb8eefec776c4fc105ec051eba9eaf1a9146f2261d76c099c7ef1a3a83a85",
+        "retrieved": "2026-12-26T17:12:00+00:00",
+        "method": "download",
+        "verified": "2026-12-26T17:12:00+00:00"
+      },
+      "pdf": {
+        "url": "https://arxiv.org/pdf/1201.4684v2",
+        "path": "data/raw/spec01/1201.4684v2.pdf",
+        "role": "pdf",
+        "bytes": 148478,
+        "sha256": "c5e9a25f28b0f31314fa8e337b5eccc83affd2669a1d20d2c73408f5af021db3",
+        "retrieved": "2026-11-28T22:27:07Z",
+        "method": "reuse",
+        "verified": "2026-12-26T17:15:12+00:00"
+      },
+      "eprint": {
+        "url": "https://arxiv.org/src/1201.4684v2",
+        "path": "data/raw/spec01/1201.4684v2.eprint",
+        "role": "eprint",
+        "bytes": 25174,
+        "sha256": "f3fa723997e72cef52723cdb6cc3601fd7c0eb18635163586c2fd88a9dac8876",
+        "retrieved": "2026-11-28T22:27:10Z",
+        "method": "reuse",
+        "verified": "2026-12-26T17:15:12+00:00"
+      }
+    },
+    "structure": "tex",
+    "inventory": {
+      "main": "manuscript.tex",
+      "files": [
+        "dectime.1550-5418.ps",
+        "manuscript.tex",
+        "ratime.1550-5418.ps"
+      ],
+      "closure": [
+        {
+          "member": "manuscript.tex",
+          "inputs": [],
+          "labels": [
+            "sec:intro",
+            "sec:vlbi",
+            "tab:obs",
+            "sec:results",
+            "tab:fit",
+            "fig:fit",
+            "sec:velocity"
+          ],
+          "environments": {
+            "deluxetable": 2
+          },
+          "sections": 4,
+          "brackets": 0,
+          "dollar_pairs": 0
+        }
+      ],
+      "duplicates": [],
+      "tables": 2,
+      "sections": 4,
+      "pdf_table_candidates": [
+        1,
+        2
+      ],
+      "pdf_section_candidates": [
+        1,
+        2
+      ],
+      "outline": "uncertain: layout, case and columns affect heading detection"
+    },
+    "reason": null
+  },
+  {
+    "version": "1305.3036v2",
+    "title": "Radio properties of the magnetar near Sagittarius A* from observations with the Australia Telescope Compact Array",
+    "authors": [
+      "Shannon, Ryan M.",
+      "Johnston, Simon"
+    ],
+    "doi": "10.1093/mnrasl/slt088",
+    "doi_listed": true,
+    "latest": 2,
+    "key": "P4",
+    "pages": 4,
+    "artifacts": {
+      "html": {
+        "url": "https://arxiv.org/abs/1305.3036v2",
+        "path": "data/raw/spec01/1305.3036v2.html",
+        "role": "html",
+        "bytes": 43408,
+        "sha256": "8044d278fadb6e5f777f40051566768296119ecdf674f2912b54bef5f7e5f394",
+        "retrieved": "2026-12-26T17:12:03+00:00",
+        "method": "download",
+        "verified": "2026-12-26T17:12:03+00:00"
+      },
+      "pdf": {
+        "url": "https://arxiv.org/pdf/1305.3036v2",
+        "path": "data/raw/spec01/1305.3036v2.pdf",
+        "role": "pdf",
+        "bytes": 149725,
+        "sha256": "c3cb55e2968a309c0392c2e34d302a6606ac1ca7d773ed5ca06a95ecdc9869a9",
+        "retrieved": "2026-11-28T22:27:17Z",
+        "method": "reuse",
+        "verified": "2026-12-26T17:15:12+00:00"
+      },
+      "eprint": {
+        "url": "https://arxiv.org/src/1305.3036v2",
+        "path": "data/raw/spec01/1305.3036v2.eprint",
+        "role": "eprint",
+        "bytes": 18581,
+        "sha256": "185caa3a414231b15657c3614a5662ec12e5afad74c0001b678d658983c5d433",
+        "retrieved": "2026-11-28T22:27:20Z",
+        "method": "reuse",
+        "verified": "2026-12-26T17:15:12+00:00"
+      }
+    },
+    "structure": "tex",
+    "inventory": {
+      "main": "gc_mag_rev5.tex",
+      "files": [
+        "PA.eps",
+        "flux.ps",
+        "gc_mag_rev5.tex",
+        "profile_17GHz.eps",
+        "profile_5GHz.eps",
+        "stokes.eps"
+      ],
+      "closure": [
+        {
+          "member": "gc_mag_rev5.tex",
+          "inputs": [],
+          "labels": [
+            "fg:profile",
+            "fg:iquv",
+            "fg:rm",
+            "fg:flux"
+          ],
+          "environments": {
+            "eqnarray": 1,
+            "equation": 1
+          },
+          "sections": 5,
+          "brackets": 0,
+          "dollar_pairs": 0
+        }
+      ],
+      "duplicates": [],
+      "tables": 0,
+      "sections": 5,
+      "pdf_table_candidates": [],
+      "pdf_section_candidates": [
+        1,
+        3,
+        4
+      ],
+      "outline": "uncertain: layout, case and columns affect heading detection"
+    },
+    "reason": null
+  },
+  {
+    "version": "2011.08653v2",
+    "title": "The new magnetar SGR J1830-0645 in outburst",
+    "authors": [
+      "Zelati, F. Coti",
+      "Borghese, A.",
+      "Israel, G. L.",
+      "Rea, N.",
+      "Esposito, P.",
+      "Pilia, M.",
+      "Burgay, M.",
+      "Possenti, A.",
+      "Corongiu, A.",
+      "Ridolfi, A.",
+      "Dehman, C.",
+      "Vigano, D.",
+      "Turolla, R.",
+      "Zane, S.",
+      "Tiengo, A.",
+      "Keane, E. F."
+    ],
+    "doi": "10.3847/2041-8213/abda52",
+    "doi_listed": true,
+    "latest": 2,
+    "key": "P5",
+    "pages": 10,
+    "artifacts": {
+      "html": {
+        "url": "https://arxiv.org/abs/2011.08653v2",
+        "path": "data/raw/spec01/2011.08653v2.html",
+        "role": "html",
+        "bytes": 46259,
+        "sha256": "6cfb060f33bf69328f612c3c0b668ed4c53b84474233d916a56a6f697384eec0",
+        "retrieved": "2026-12-26T17:12:06+00:00",
+        "method": "download",
+        "verified": "2026-12-26T17:12:06+00:00"
+      },
+      "pdf": {
+        "url": "https://arxiv.org/pdf/2011.08653v2",
+        "path": "data/raw/spec01/2011.08653v2.pdf",
+        "role": "pdf",
+        "bytes": 2910616,
+        "sha256": "8ade9bd6bc6d46347f1839e473c917f7c3d6b46dc8657b61aa122d98db973d1b",
+        "retrieved": "2026-11-28T22:27:27Z",
+        "method": "reuse",
+        "verified": "2026-12-26T17:15:12+00:00"
+      },
+      "eprint": {
+        "url": "https://arxiv.org/src/2011.08653v2",
+        "path": "data/raw/spec01/2011.08653v2.eprint",
+        "role": "eprint",
+        "bytes": 2238569,
+        "sha256": "dc14e2c3d9245d912d92524d3bf999f4966712b901fa7dd07fb7c118a06bdc5b",
+        "retrieved": "2026-11-28T22:27:32Z",
+        "method": "reuse",
+        "verified": "2026-12-26T17:15:12+00:00"
+      }
+    },
+    "structure": "tex",
+    "inventory": {
+      "main": "ms_final.tex",
+      "files": [
+        "Fig1.pdf",
+        "Fig2.pdf",
+        "Fig4.pdf",
+        "LC_swift40001.pdf",
+        "LC_swift40004.pdf",
+        "LC_swift40005.pdf",
+        "LC_swift40006.pdf",
+        "LC_swift71002.pdf",
+        "LC_swift71004.pdf",
+        "aastex63.cls",
+        "ms_final.tex",
+        "orcid-ID.png"
+      ],
+      "closure": [
+        {
+          "member": "ms_final.tex",
+          "inputs": [],
+          "labels": [
+            "sec:intro",
+            "tab:observations",
+            "sec:X",
+            "sec:swift",
+            "fig:spectroscopy",
+            "sec:xmm",
+            "sec:nustar",
+            "fig:timing",
+            "results",
+            "sec:BATbursts",
+            "sec:xrayanalysis",
+            "sec:timing",
+            "fig:bursts",
+            "sec:XRTbursts",
+            "tab:bursts",
+            "sec:radio",
+            "sec:srt",
+            "sec:parkes",
+            "fig:discussion",
+            "sec:discussion"
+          ],
+          "environments": {
+            "deluxetable*": 1,
+            "deluxetable": 1
+          },
+          "sections": 5,
+          "brackets": 0,
+          "dollar_pairs": 4
+        }
+      ],
+      "duplicates": [],
+      "tables": 2,
+      "sections": 5,
+      "pdf_table_candidates": [
+        1,
+        2
+      ],
+      "pdf_section_candidates": [
+        3,
+        5,
+        6,
+        8,
+        12
+      ],
+      "outline": "uncertain: layout, case and columns affect heading detection"
+    },
+    "reason": null
+  },
+  {
+    "version": "2108.02939v1",
+    "title": "A month of monitoring the new magnetar Swift J1555.2-5402 during an X-ray outburst",
+    "authors": [
+      "Enoto, Teruaki",
+      "Ng, Mason",
+      "Hu, Chin-ping",
+      "Guver, Tolga",
+      "Jaisawal, Gaurava K.",
+      "O'Connor, Brendan",
+      "Gogus, Ersin",
+      "Lien, Amy",
+      "Kisaka, Shota",
+      "Wadiasingh, Zorawar",
+      "Majid, Walid A.",
+      "Pearlman, Aaron B.",
+      "Arzoumanian, Zaven",
+      "Bansal, Karishma",
+      "Blumer, Harsha",
+      "Chakrabarty, Deepto",
+      "Gendreau, Keith",
+      "Ho, Wynn C. G.",
+      "Kouveliotou, Chryssa",
+      "Ray, Paul S.",
+      "Strohmayer, Tod E.",
+      "Younes, George",
+      "Palmer, David M.",
+      "Sakamoto, Takanori",
+      "Akahori, Takuya",
+      "Eie, Sujin"
+    ],
+    "doi": "10.3847/2041-8213/ac2665",
+    "doi_listed": true,
+    "latest": 1,
+    "key": "P6",
+    "pages": 26,
+    "artifacts": {
+      "html": {
+        "url": "https://arxiv.org/abs/2108.02939v1",
+        "path": "data/raw/spec01/2108.02939v1.html",
+        "role": "html",
+        "bytes": 49219,
+        "sha256": "02832827b99169c99614abb3cb494b4ba0c8175e5fa1c203f9f71403c9f733ba",
+        "retrieved": "2026-12-26T17:12:09+00:00",
+        "method": "download",
+        "verified": "2026-12-26T17:12:09+00:00"
+      },
+      "pdf": {
+        "url": "https://arxiv.org/pdf/2108.02939v1",
+        "path": "data/raw/spec01/2108.02939v1.pdf",
+        "role": "pdf",
+        "bytes": 1278625,
+        "sha256": "506a6a60be9404ec280102f088b8c9adcb9a69b9d6c129b47893ab71b4099804",
+        "retrieved": null,
+        "method": "reuse",
+        "verified": "2026-12-26T17:15:12+00:00"
+      },
+      "eprint": {
+        "url": "https://arxiv.org/src/2108.02939v1",
+        "path": "data/raw/spec01/2108.02939v1.eprint",
+        "role": "eprint",
+        "bytes": 637119,
+        "sha256": "2407b6eee225a4392adbe3fb3cd50423b3fd66b88bcbd307f846002ee1d1b77b",
+        "retrieved": "2026-12-26T17:12:37+00:00",
+        "method": "download",
+        "verified": "2026-12-26T17:12:37+00:00"
+      }
+    },
+    "structure": "tex",
+    "inventory": {
+      "main": "main.tex",
+      "files": [
+        "aasjournal.bst",
+        "aastex631.cls",
+        "apj.bst",
+        "fig_LxLsd.pdf",
+        "fig_burst_lightcurve_swift_vs_nicer_2ms.pdf",
+        "fig_burst_spectrum_26.pdf",
+        "fig_energy_resolved_pulse_profile.pdf",
+        "fig_fluence_distribution.pdf",
+        "fig_glitch_all.pdf",
+        "fig_hardness.pdf",
+        "fig_nicer_monitoring_spectrum.pdf",
+        "fig_nicer_monitoring_timing.pdf",
+        "fig_pf_vs_energy.pdf",
+        "fig_ppdot_name_v210806.pdf",
+        "fig_pulsed_fraction.pdf",
+        "fig_swift_j1555_oplot_eeufspec_final.pdf",
+        "fig_swift_j1555_oplot_final.pdf",
+        "main.bbl",
+        "main.tex",
+        "orcid-ID.png",
+        "reference.bib",
+        "tab_burst_bat.tex",
+        "tab_burst_nicer.tex",
+        "tab_glitch_all.tex",
+        "tab_glitch_seg.tex",
+        "tab_obsid_dsn.tex",
+        "tab_obsid_nicer.tex",
+        "tab_obsid_nustar.tex",
+        "tab_obsid_swift.tex",
+        "tab_outburst.tex",
+        "tab_param.tex"
+      ],
+      "closure": [
+        {
+          "member": "main.tex",
+          "inputs": [
+            "tab_param.tex",
+            "tab_obsid_swift.tex",
+            "tab_obsid_nicer.tex",
+            "tab_obsid_nustar.tex",
+            "tab_obsid_dsn.tex",
+            "tab_burst_bat.tex",
+            "tab_burst_nicer.tex",
+            "tab_glitch_all.tex",
+            "tab_outburst.tex"
+          ],
+          "labels": [
+            "sec:Introduction",
+            "sec:Observation and Data Reduction",
+            "sec:vera",
+            "sec:Data Analysis and Results",
+            "sec:timing",
+            "sec:spectrum",
+            "Short Bursts",
+            "sec:Discussion",
+            "sec:associations",
+            "sec:compare_radio",
+            "fig:monitoring",
+            "fig:pulse_profile",
+            "fig:tmp_fig_xray_spectrum",
+            "fig:discussion",
+            "fig:fluence",
+            "fig:BAT_bursts",
+            "sec:appendixtiming",
+            "fig:glitch"
+          ],
+          "environments": {},
+          "sections": 8,
+          "brackets": 0,
+          "dollar_pairs": 0
+        },
+        {
+          "member": "tab_outburst.tex",
+          "inputs": [],
+          "labels": [
+            "tab:radio-loud_outburst",
+            "tab:radio-quiet_outburst"
+          ],
+          "environments": {
+            "deluxetable*": 2
+          },
+          "sections": 0,
+          "brackets": 0,
+          "dollar_pairs": 0
+        },
+        {
+          "member": "tab_glitch_all.tex",
+          "inputs": [],
+          "labels": [
+            "tab:summary_glitch"
+          ],
+          "environments": {
+            "deluxetable*": 1
+          },
+          "sections": 0,
+          "brackets": 0,
+          "dollar_pairs": 0
+        },
+        {
+          "member": "tab_burst_nicer.tex",
+          "inputs": [],
+          "labels": [
+            "tab_burst_nicer"
+          ],
+          "environments": {
+            "deluxetable*": 1
+          },
+          "sections": 0,
+          "brackets": 0,
+          "dollar_pairs": 0
+        },
+        {
+          "member": "tab_burst_bat.tex",
+          "inputs": [],
+          "labels": [
+            "tab_burst_bat"
+          ],
+          "environments": {
+            "deluxetable*": 1
+          },
+          "sections": 0,
+          "brackets": 0,
+          "dollar_pairs": 0
+        },
+        {
+          "member": "tab_obsid_dsn.tex",
+          "inputs": [],
+          "labels": [
+            "tab_obsid_dsn"
+          ],
+          "environments": {
+            "deluxetable": 1
+          },
+          "sections": 0,
+          "brackets": 0,
+          "dollar_pairs": 0
+        },
+        {
+          "member": "tab_obsid_nustar.tex",
+          "inputs": [],
+          "labels": [
+            "tab_obsid_nustar"
+          ],
+          "environments": {
+            "deluxetable*": 1
+          },
+          "sections": 0,
+          "brackets": 0,
+          "dollar_pairs": 0
+        },
+        {
+          "member": "tab_obsid_nicer.tex",
+          "inputs": [],
+          "labels": [
+            "tab_obsid_nicer"
+          ],
+          "environments": {
+            "deluxetable*": 1
+          },
+          "sections": 0,
+          "brackets": 0,
+          "dollar_pairs": 0
+        },
+        {
+          "member": "tab_obsid_swift.tex",
+          "inputs": [],
+          "labels": [
+            "tab_obsid_swift"
+          ],
+          "environments": {
+            "deluxetable*": 1
+          },
+          "sections": 0,
+          "brackets": 0,
+          "dollar_pairs": 0
+        },
+        {
+          "member": "tab_param.tex",
+          "inputs": [],
+          "labels": [
+            "tab:summary_parameter"
+          ],
+          "environments": {
+            "deluxetable*": 1
+          },
+          "sections": 0,
+          "brackets": 0,
+          "dollar_pairs": 0
+        }
+      ],
+      "duplicates": [],
+      "tables": 10,
+      "sections": 8,
+      "pdf_table_candidates": [
+        1
+      ],
+      "pdf_section_candidates": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        15
+      ],
+      "outline": "uncertain: layout, case and columns affect heading detection"
+    },
+    "reason": null
+  },
+  {
+    "version": "1607.04107v2",
+    "title": "Magnetar-like activity from the central compact object in the SNR RCW103",
+    "authors": [
+      "Rea, Nanda",
+      "Borghese, Alice",
+      "Esposito, Paolo",
+      "Zelati, Francesco Coti",
+      "Bachetti, Matteo",
+      "Israel, Gian Luca",
+      "De Luca, Andrea"
+    ],
+    "doi": "10.3847/2041-8205/828/1/L13",
+    "doi_listed": true,
+    "latest": 2,
+    "key": "P7",
+    "pages": 6,
+    "artifacts": {
+      "html": {
+        "url": "https://arxiv.org/abs/1607.04107v2",
+        "path": "data/raw/spec01/1607.04107v2.html",
+        "role": "html",
+        "bytes": 44520,
+        "sha256": "a0479e60bdc18d01ef6d4fc67729fe6814c6ae7d6a5fc92186837edd67dada44",
+        "retrieved": "2026-12-26T17:12:41+00:00",
+        "method": "download",
+        "verified": "2026-12-26T17:12:41+00:00"
+      },
+      "pdf": {
+        "url": "https://arxiv.org/pdf/1607.04107v2",
+        "path": "data/raw/spec01/1607.04107v2.pdf",
+        "role": "pdf",
+        "bytes": 6549191,
+        "sha256": "5ee3f12992152c95a8ad9b339d1b67598c03cb9c3ca40c1fb3f629d247604109",
+        "retrieved": null,
+        "method": "reuse",
+        "verified": "2026-12-26T17:15:12+00:00"
+      },
+      "eprint": {
+        "url": "https://arxiv.org/src/1607.04107v2",
+        "path": "data/raw/spec01/1607.04107v2.eprint",
+        "role": "eprint",
+        "bytes": 6227345,
+        "sha256": "8383e654679e7833422606c9e2f26d81b010f2e1532ce2ae94e58edf1dde66dc",
+        "retrieved": "2026-12-26T17:12:46+00:00",
+        "method": "download",
+        "verified": "2026-12-26T17:12:46+00:00"
+      }
+    },
+    "structure": "tex",
+    "inventory": {
+      "main": "ms_rev4.tex",
+      "files": [
+        "Fig1a.pdf",
+        "Fig1b.pdf",
+        "Fig2a.pdf",
+        "Fig2b.pdf",
+        "Fig2c.pdf",
+        "Fig3.pdf",
+        "emulateapj.cls",
+        "ms_rev4.tex",
+        "natbib.sty"
+      ],
+      "closure": [
+        {
+          "member": "ms_rev4.tex",
+          "inputs": [],
+          "labels": [
+            "obs",
+            "swift",
+            "burst",
+            "chandra",
+            "nustar",
+            "longterm",
+            "results",
+            "lc",
+            "spectra",
+            "discussion"
+          ],
+          "environments": {},
+          "sections": 5,
+          "brackets": 0,
+          "dollar_pairs": 0
+        }
+      ],
+      "duplicates": [],
+      "tables": 0,
+      "sections": 5,
+      "pdf_table_candidates": [],
+      "pdf_section_candidates": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "outline": "uncertain: layout, case and columns affect heading detection"
+    },
+    "reason": null
+  },
+  {
+    "version": "2505.04430v1",
+    "title": "Slow and steady: long-term evolution of the 76-second pulsar J0901-4046",
+    "authors": [
+      "Bezuidenhout, M. C.",
+      "Bhat, N. D. R.",
+      "Caleb, M.",
+      "Driessen, L. N.",
+      "Jankowski, F.",
+      "Kramer, M.",
+      "Morello, V.",
+      "Pastor-Marazuela, I.",
+      "Rajwade, K.",
+      "Roy, J.",
+      "Stappers, B. W.",
+      "Surnis, M.",
+      "Tian, J."
+    ],
+    "doi": "10.1093/mnras/staf773",
+    "doi_listed": false,
+    "latest": 1,
+    "key": "P8",
+    "pages": 15,
+    "artifacts": {
+      "html": {
+        "url": "https://arxiv.org/abs/2505.04430v1",
+        "path": "data/raw/spec01/2505.04430v1.html",
+        "role": "html",
+        "bytes": 44389,
+        "sha256": "cf32b53f19f3aea6f88e74c55c441061c872332a6dc3eba8e20437ab94ee5bab",
+        "retrieved": "2026-12-26T17:12:49+00:00",
+        "method": "download",
+        "verified": "2026-12-26T17:12:49+00:00"
+      },
+      "pdf": {
+        "url": "https://arxiv.org/pdf/2505.04430v1",
+        "path": "data/raw/spec01/2505.04430v1.pdf",
+        "role": "pdf",
+        "bytes": 9653002,
+        "sha256": "7849fdfc04157edfbc33a96f121f2f83679c1ab982499f23c302d2916f81ee8d",
+        "retrieved": null,
+        "method": "reuse",
+        "verified": "2026-12-26T17:15:12+00:00"
+      },
+      "eprint": {
+        "url": "https://arxiv.org/src/2505.04430v1",
+        "path": "data/raw/spec01/2505.04430v1.eprint",
+        "role": "eprint",
+        "bytes": 8649023,
+        "sha256": "a3eb11faa2de6c9f47f18f7bf2dc69abf13a54f65c4bea4db09a591de9cb7295",
+        "retrieved": "2026-12-26T17:12:56+00:00",
+        "method": "download",
+        "verified": "2026-12-26T17:12:56+00:00"
+      }
+    },
+    "structure": "tex",
+    "inventory": {
+      "main": "main.tex",
+      "files": [
+        "00README.json",
+        "Figures/ACF_pulse_287188.pazi.b8.pdf",
+        "Figures/Dynspec_mkt_pks_gmrt.pdf",
+        "Figures/Flux_evol.pdf",
+        "Figures/MJDs.png",
+        "Figures/MTP0013_WvsF.png",
+        "Figures/MTP0013_shapes.png",
+        "Figures/MTP13_PTUSE_Sum_hires.pdf",
+        "Figures/MTP13_Timing_v2.pdf",
+        "Figures/Obsdates.pdf",
+        "Figures/PED.pdf",
+        "Figures/Spectral_fit.pdf",
+        "Figures/Stamp_profiles/pulse_286999.pazi.b8_stamp.pdf",
+        "Figures/Stamp_profiles/pulse_287002.pazi.b8_stamp.pdf",
+        "Figures/Stamp_profiles/pulse_287025.pazi.b4_stamp.pdf",
+        "Figures/Stamp_profiles/pulse_287033.pazi.b4_stamp.pdf",
+        "Figures/Stamp_profiles/pulse_287084.pazi.b8_stamp.pdf",
+        "Figures/Stamp_profiles/pulse_287188.pazi.b8_stamp.pdf",
+        "Figures/Stamp_profiles/pulse_287213.pazi.b8_stamp.pdf",
+        "Figures/Stamp_profiles/pulse_287271.pazi.b4_stamp.pdf",
+        "Figures/Stamp_profiles/pulse_287272.pazi.b4_stamp.pdf",
+        "Figures/Sub-pulse_spectral_variance.png",
+        "Figures/Weibull.pdf",
+        "Figures/WvsF_hist.png",
+        "main.bbl",
+        "main.bib",
+        "main.tex"
+      ],
+      "closure": [
+        {
+          "member": "main.tex",
+          "inputs": [],
+          "labels": [
+            "firstpage",
+            "sec:obs",
+            "fig:obsdates",
+            "subsec:meerkatobs",
+            "table:obsparam",
+            "subsec:pksobs",
+            "subsec:gmrtobs",
+            "subsec:mwaobs",
+            "sec:results",
+            "tab:mtp13_timingpars",
+            "subsec:timing",
+            "fig:mtp13_timing",
+            "subsec:pwidth",
+            "fig:mtp13_fbfuse+pks_sum",
+            "eq:thorsett",
+            "eq:eta_prime",
+            "sec:penergy",
+            "subsec:spectrum",
+            "fig:enter-label",
+            "fig:pulse_widths",
+            "fig:width_histograms",
+            "eq:gaussian",
+            "eq:lognormal",
+            "table:MTP13_PED_fits",
+            "fig:mtp13_ped",
+            "fig:flux_evol",
+            "fig:mtp13_ptuse_sum",
+            "subsec:pmorph",
+            "fig:mtp13_shape_examples",
+            "table:shape_types",
+            "fig:mtp13_mjd_shapes",
+            "eq:mtp13_weibull",
+            "eq:mtp13_exp",
+            "fig:mtp13_weibull",
+            "fig:sub-pulse_spectral_variance",
+            "eq:mtp13_acf",
+            "fig:mtp13_acf",
+            "sec:discussion",
+            "table:MTP13_quasiper_delays",
+            "lastpage"
+          ],
+          "environments": {
+            "table*": 3,
+            "table": 2,
+            "equation": 12
+          },
+          "sections": 6,
+          "brackets": 0,
+          "dollar_pairs": 0
+        }
+      ],
+      "duplicates": [],
+      "tables": 5,
+      "sections": 6,
+      "pdf_table_candidates": [
+        1,
+        3,
+        5
+      ],
+      "pdf_section_candidates": [
+        1,
+        3,
+        4,
+        9
+      ],
+      "outline": "uncertain: layout, case and columns affect heading detection"
+    },
+    "reason": null
+  }
+]

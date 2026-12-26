@@ -1,72 +1,24 @@
-<!--
 ---
-title: "Source Code"
-description: "Python packages implementing the Astronomy RAG Corpus pipeline"
-author: "VintageDon"
-date: "2026-01-03"
-version: "1.0"
-status: "Active"
+title: Existing source code
+date: 2026-12-26
+status: Pilot available for review
 tags:
-  - type: directory-readme
   - domain: corpus
-  - phase: foundation
----
--->
-
-# Source Code
-
-Python packages implementing the Astronomy RAG Corpus ingestion and retrieval pipeline. Organized by pipeline stage, with shared utilities at the package root.
-
+  - type: reference
 ---
 
-## 1. Contents
+# Source code
 
-```
-src/
-├── acquisition/            # arXiv/ADS paper retrieval
-│   └── README.md
-├── logging_config.py       # Centralized logging setup
-├── __init__.py             # Package metadata
-└── README.md               # This file
-```
+Use [spec01](spec01/README.md) for the local evidence finder and [pilot tests](../tests/spec01/README.md) for offline regressions. The packages below and their dated assessments belong to the earlier prototype.
 
----
+| Path | Existing responsibility | Restart assessment |
+|---|---|---|
+| [acquisition](acquisition/README.md) | arXiv downloads, PDF validation, archive extraction | Candidate for reuse after focused verification |
+| [extraction](extraction/README.md) | LaTeX/PDF extraction and structured models | Existing LaTeX cleaning deletes tables; output lacks the new evidence-location contract |
+| [storage](storage/README.md) | PostgreSQL connections, chunking, embeddings, ingestion, hybrid search | Known defects; not a prerequisite for the files/DuckDB pilot |
+| `logging_config.py` | Shared logging | Existing utility |
+| `__init__.py` | Package initialization | Existing utility |
 
-## 2. Files
+Do not infer a working pipeline from the presence of these modules. The shared ML01a environment cannot currently collect the old tests because project dependencies are missing. Model and database checks need separate, explicit inputs; broad exception-to-skip handlers do not establish successful retrieval.
 
-| File | Description |
-|------|-------------|
-| `__init__.py` | Package initialization, version string |
-| `logging_config.py` | Centralized logging configuration; call once at entry point |
-
----
-
-## 3. Subdirectories
-
-| Directory | Description |
-|-----------|-------------|
-| [acquisition/](acquisition/README.md) | Paper source retrieval from arXiv and ADS |
-
----
-
-## 4. Future Packages
-
-As phases complete, additional packages will be added:
-
-| Package | Phase | Purpose |
-|---------|-------|---------|
-| `extraction/` | Foundation | LaTeX/PDF text extraction |
-| `storage/` | Foundation | Database operations |
-| `retrieval/` | Hybrid Engine | Semantic and graph search |
-| `agent/` | Agent | LangGraph workflows |
-| `mcp/` | Interface | MCP server implementations |
-
----
-
-## 5. Related
-
-| Document | Relationship |
-|----------|--------------|
-| [Project Root](../README.md) | Parent directory |
-| [Phase 01 Worklog](../work-logs/01-ideation-and-setup/README.md) | Architecture decisions |
-| [Phase 03 Worklog](../work-logs/03-arxiv-client-implementation/README.md) | First implementation |
+See [Pilot review](../docs/spec01-pilot-review.md), [the reassessment](../docs/reassessment-2026-11-07.md), and [agent guidance](../AGENTS.md).

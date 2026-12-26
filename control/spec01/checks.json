@@ -1,0 +1,181 @@
+[
+  {
+    "id": "C01",
+    "kind": "passage",
+    "mode": "literal",
+    "query": "J1550-5418",
+    "filters": {
+      "paper": "P3"
+    },
+    "rationale": "Astrometry summary p. 1",
+    "origin": "design §6",
+    "status": "proposed",
+    "expected": [
+      "C01"
+    ]
+  },
+  {
+    "id": "C02",
+    "kind": "passage",
+    "mode": "literal",
+    "query": "J1745-2900",
+    "filters": {
+      "paper": "P4"
+    },
+    "rationale": "Radio summary p. 1",
+    "origin": "design §6",
+    "status": "proposed",
+    "expected": [
+      "C02"
+    ]
+  },
+  {
+    "id": "C03",
+    "kind": "passage",
+    "mode": "literal",
+    "query": "J1830-0645",
+    "filters": {
+      "paper": "P5"
+    },
+    "rationale": "Outburst summary p. 1",
+    "origin": "design §6",
+    "status": "proposed",
+    "expected": [
+      "C03"
+    ]
+  },
+  {
+    "id": "C04",
+    "kind": "passage",
+    "mode": "bm25",
+    "query": "dispersion measure pulse profile",
+    "filters": {
+      "paper": "P4"
+    },
+    "rationale": "Dispersion analysis p. 2",
+    "origin": "design §6",
+    "status": "proposed",
+    "expected": [
+      "C04"
+    ]
+  },
+  {
+    "id": "C05",
+    "kind": "table",
+    "mode": "bm25",
+    "query": "timing properties period derivative",
+    "filters": {
+      "paper": "P1"
+    },
+    "rationale": "Table 2 p. 18",
+    "origin": "design §6",
+    "status": "proposed",
+    "expected": [
+      "C05"
+    ]
+  },
+  {
+    "id": "C06",
+    "kind": "table",
+    "mode": "bm25",
+    "query": "frequency derivative timing solution",
+    "filters": {
+      "paper": "P2"
+    },
+    "rationale": "Compare derivative in abstract p. 1 and Table 1 row p. 7",
+    "origin": "design §6",
+    "status": "proposed",
+    "expected": [
+      "C06a",
+      "C06b"
+    ]
+  },
+  {
+    "id": "C07",
+    "kind": "table",
+    "mode": "bm25",
+    "query": "VLBI results proper motion",
+    "filters": {
+      "paper": "P3"
+    },
+    "rationale": "Table 2 p. 5",
+    "origin": "design §6",
+    "status": "proposed",
+    "expected": [
+      "C07"
+    ]
+  },
+  {
+    "id": "C08",
+    "kind": "equation",
+    "mode": "bm25",
+    "query": "scale height isothermal exponential",
+    "filters": {
+      "paper": "P1"
+    },
+    "rationale": "Displayed density models p. 7",
+    "origin": "design §6",
+    "status": "proposed",
+    "expected": [
+      "C08"
+    ]
+  },
+  {
+    "id": "C09",
+    "kind": "equation",
+    "mode": "bm25",
+    "query": "polarization position angle",
+    "filters": {
+      "paper": "P4"
+    },
+    "rationale": "Position angle relation p. 3",
+    "origin": "design §6",
+    "status": "proposed",
+    "expected": [
+      "C09"
+    ]
+  },
+  {
+    "id": "C10",
+    "kind": "equation",
+    "mode": "bm25",
+    "query": "dipole magnetic field period derivative",
+    "filters": {
+      "paper": "P1"
+    },
+    "rationale": "Inline field relation p. 2",
+    "origin": "design §6",
+    "status": "proposed",
+    "expected": [
+      "C10"
+    ]
+  },
+  {
+    "id": "C11",
+    "kind": "empty",
+    "mode": "literal",
+    "query": "J1822.3-1606",
+    "filters": {
+      "paper": "P2",
+      "version": "1401.6965v2"
+    },
+    "rationale": "Unavailable revision",
+    "origin": "design §6",
+    "status": "proposed",
+    "expected": []
+  },
+  {
+    "id": "C12",
+    "kind": "empty",
+    "mode": "bm25",
+    "query": "proper motion",
+    "filters": {
+      "paper": "P3",
+      "label": "Table 999"
+    },
+    "rationale": "Absent label",
+    "origin": "design §6",
+    "status": "proposed",
+    "expected": []
+  }
+]
