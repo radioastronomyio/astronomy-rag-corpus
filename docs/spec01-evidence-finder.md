@@ -1,7 +1,7 @@
 ---
 title: Spec01 draft — small astronomy evidence finder
 date: 2026-11-07
-status: Draft for triad review; not dispatched
+status: Historical proposal superseded by the eight-paper pilot
 version: 0.1
 tags:
   - domain: corpus

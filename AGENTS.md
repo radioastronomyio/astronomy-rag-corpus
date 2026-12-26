@@ -1,63 +1,62 @@
 ---
 title: Astronomy RAG agent guidance
-date: 2026-11-07
-status: Pre-Spec01 design review
+date: 2026-12-26
+status: Spec 01 pilot awaiting review
 tags:
   - domain: documentation
   - type: guide
 ---
 
-# AGENTS.md
+# Astronomy RAG Corpus
 
-Instructions for coding and research agents working on Astronomy RAG Corpus.
+Read the ignored local session pointer if present, then the [README](README.md),
+[design](docs/design.md), [decision packet](docs/spec01-pilot-review.md)
+and [commands](src/spec01/README.md). Update only the local session pointer
+for the active checkout. Preserve the October research notes, other attempts,
+stashes and unrelated work. Follow the host and workspace authoring guidance.
 
-## Current intent
+## Pilot workflow
 
-This older prototype predates the triad and is being reassessed. Don selected two directions on November 7, 2026:
+Use Python 3.14.4, the project environment from the README and Poppler
+26.01.0. Check the [input requirements](docs/spec01-pilot-review.md#reproduction)
+first. Run from the root.
 
-1. The first useful result is **finding passages, tables, and equations with verifiable citations**.
-2. Use **files plus DuckDB**, with a local evidence store and rebuildable search indexes.
+```bash
+.venv/bin/python -m unittest discover -s tests/spec01 -v
+.venv/bin/python -m src.spec01 acquire
+.venv/bin/python -m src.spec01 rebuild
+.venv/bin/python -m src.spec01 search J1550-5418 --paper P3
+.venv/bin/python -m src.spec01 trace ms-0036 period
+.venv/bin/python -m src.spec01 evaluate --out outputs/spec01/review
+```
 
-Don then narrowed the scope: a small selection of arXiv astronomy papers; keep it simple. The current draft proposes five papers and twelve checks. These numbers and the remaining design details are proposals, not an approved implementation spec.
+Choose a new report directory for each evaluation. Preserve the first run.
+Keep one local writer, close before opening read-only readers, and explicitly
+load FTS. No live network database, GPU, embeddings or service is required.
+Do not install legacy requirements into the shared environment. Keep the
+old prototype separate. The [November reassessment](docs/reassessment-2026-11-07.md)
+records failed collection and unreliable skips in legacy tests.
 
-Do not resume the old phase plan automatically. PostgreSQL, Neo4j, embeddings, autonomous research agents, and a web application are not prerequisites for this pilot. Preserve existing source as candidates; repair or replace only what the selected Spec01 actually needs.
+## Evidence and publication
 
-## Session orientation
-
-1. Read `spec/current-state.md` if it exists. It is an ignored, host-local session pointer and may be absent in a clean clone.
-2. Read [README.md](README.md), [the reassessment](docs/reassessment-2026-11-07.md), and [the Spec01 draft](docs/spec01-evidence-finder.md).
-3. Read additional source and documentation only as needed.
-4. Update the local session pointer before ending a work session; update tracked guidance when project facts or decisions change.
-
-The old `spec/architecture.md`, `phases.md`, `tech-stack.md`, and `landscape.md` were removed in local commit `5c959af`; their canonical migrated destination has not been established. Do not invent those files or treat dangling old references as current instructions.
-
-The local `docs/restart-2026-10-04/` package is uncommitted historical research with proposed scientific references and evaluation tasks. Preserve it. It is not an approved Spec01 and its larger three-domain study does not override Don's small-pilot scope.
-
-## Environment and data
-
-- Active host: **ML01a**. Checkout: `/opt/agents/repos/astronomy-rag-corpus`.
-- Host/workspace rules live at `/opt/agents/AGENTS.md` and `/opt/agents/repos/AGENTS.md`; current runtime guidance is `/opt/agents/repos/docs/environments/ml01a-project-work.md` when those paths exist.
-- The inspected shared runtime provides Python 3.14.4 and DuckDB 1.5.6. Spec01 must qualify and pin its own minimal dependencies. Do not install the old broad requirements into the shared environment automatically.
-- No NVIDIA adapter was listed in the November inspection. Do not assume ML01's former A4000 is available or require a GPU for the pilot.
-- Configure artifact locations explicitly. Keep original papers, derived evidence, and disposable indexes distinct. Treat paper versions and hashes as provenance; ADS bibcode and DOI are optional cross-references, not acquisition prerequisites.
-- Preserve manually reviewed manifests, bookmarks, and check definitions as versioned control inputs. They must survive deleting/rebuilding derived files; do not hide them only in ignored runtime storage.
-- Use a single process to build a local DuckDB snapshot, then close it before separate read-only consumers open it. Do not have triad processes write a shared database file concurrently.
-- Keep a working DuckDB file on local storage. Archive/copy completed snapshots as files; do not assume a live SMB-hosted database is appropriate.
-- Never print or commit credentials. Legacy `PGSQL01_*` admin variables and `/opt/global-env/research.env` are not the new runtime contract.
-
-## Existing implementation and verification
-
-The repository contains acquisition, extraction, and PostgreSQL storage/retrieval code. The November assessment confirmed a long-paragraph chunking loop, invalid dense-search SQL, ranking/fusion errors, and table deletion during LaTeX cleaning. Retrieval tests catch exceptions including assertion failures and skip; a skip is not evidence of correctness.
-
-`python -m pytest --collect-only -q -p no:cacheprovider` produced 11 import errors in the inspected shared environment. Some tests require retained seed artifacts, a populated database, or model downloads. Inspect tests and use bounded, appropriate checks before running them. Report exactly what was exercised and distinguish missing dependencies, skipped tests, failed checks, and scientific validation.
-
-The existing database-reader service can inspect the pgsql01 corpus through a dedicated read-only role. It is separate from this application; zero papers and chunks were observed November 7. The files/DuckDB pilot does not require changing that database or service. No nginx site was identified for this repo.
-
-## Working conventions
-
-- Use feature branches off main and PRs for integration; use the `codex/` prefix for new Codex branches. Preserve pre-existing local commits, untracked files, stashes, and unrelated changes.
-- Commits follow Conventional Commits: `feat:`, `fix:`, `docs:`, `chore:`.
-- Python signatures have type hints and NumPy-style docstrings; handle network, file, and database failures explicitly.
-- Documentation uses YAML frontmatter and the vocabulary in [tagging-strategy.md](docs/documentation-standards/tagging-strategy.md). Each directory should have an interior README.
-- Keep observed facts, user decisions, proposals, and historical claims distinguishable. Research examples and model agreement do not constitute accepted scientific reference answers.
-- Do not publish copyrighted artifacts, generated caches, credentials, or machine settings as part of code/documentation publication. Preserve the existing local research package until its inclusion is reviewed.
+- Keep versioned originals and inspection material in ignored
+  `data/raw/spec01/`, derived evidence and DuckDB in `data/processed/spec01/`,
+  local reports in `outputs/spec01/`. Never execute paper TeX or send paper
+  files to another service.
+- Keep [controls](control/spec01/README.md) in Git. Recheck edition identity,
+  hashes, offsets, rendered pages, schema closure and independent proposal
+  evidence before any reviewed change. Retain conflicting support and missing
+  uncertainties. Never infer an alias, silently replace an edition or tune
+  retrieval to the measured set.
+- Discovery fell below target. All 17 contexts remain proposed. Only human
+  review can accept a reading. Report missed, failed, skipped and untested
+  checks separately.
+- Before publication inspect the entire diff for paper material, copied
+  equations, transcriptions, raw values, credentials, local settings, caches
+  and generated artifacts. Exclude all of them.
+- Use feature branches from main, the codex/ prefix for Codex, conventional
+  commits and PRs. Keep the pilot in draft until Don reviews it. Preserve
+  existing permissions and history.
+- Type Python signatures, document interfaces in NumPy style and handle I/O
+  failures explicitly. Use YAML frontmatter, interior READMEs and the
+  [tagging strategy](docs/documentation-standards/tagging-strategy.md).

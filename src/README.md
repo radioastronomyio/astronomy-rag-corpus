@@ -1,7 +1,7 @@
 ---
 title: Existing source code
-date: 2026-11-07
-status: Prototype under reassessment
+date: 2026-12-26
+status: Pilot available for review
 tags:
   - domain: corpus
   - type: reference
@@ -9,7 +9,7 @@ tags:
 
 # Source code
 
-These packages belong to the original prototype. The proposed files/DuckDB Spec01 has not been implemented.
+Use [spec01](spec01/README.md) for the local evidence finder and [pilot tests](../tests/spec01/README.md) for offline regressions. The packages below and their dated assessments belong to the earlier prototype.
 
 | Path | Existing responsibility | Restart assessment |
 |---|---|---|
@@ -21,4 +21,4 @@ These packages belong to the original prototype. The proposed files/DuckDB Spec0
 
 Do not infer a working pipeline from the presence of these modules. The shared ML01a environment cannot currently collect the old tests because project dependencies are missing. Model and database checks need separate, explicit inputs; broad exception-to-skip handlers do not establish successful retrieval.
 
-See [Spec01](../docs/spec01-evidence-finder.md), [the reassessment](../docs/reassessment-2026-11-07.md), and [agent guidance](../AGENTS.md).
+See [Pilot review](../docs/spec01-pilot-review.md), [the reassessment](../docs/reassessment-2026-11-07.md), and [agent guidance](../AGENTS.md).
