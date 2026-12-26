@@ -17,3 +17,8 @@ and inline assignments with a simple alphabetic left side. Inline records
 are candidates, including numeric assignments. The scanner keeps intervening
 comments and exact byte offsets. Section spans end at the next top-level
 heading or document end and may overlap other evidence.
+
+Run `python -m src.spec01.controls` after extraction to check the four
+frozen inputs against the evidence and local review material. The comparison
+module binds proposals by object and field, then checks independently
+observed regions, scales and uncertainty conventions.
